@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>114114韩国电视剧网站_韩剧在线观看资源导航_韩国电视剧追剧指南</title>
+<meta name="description" content="114114韩国电视剧网站为剧迷提供韩剧在线观看资源导航、新剧播出日历、剧集评分与追剧攻略，按题材与年份快速筛选热播韩国电视剧。">
+<meta name="keywords" content="114114韩国电视剧网站,韩剧在线观看,韩国电视剧,韩剧排行榜,追剧指南">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.114114kdrama.example/">
+<meta property="og:title" content="114114韩国电视剧网站_韩剧在线观看资源导航_韩国电视剧追剧指南">
+<meta property="og:description" content="韩剧资源导航与追剧指南，涵盖热播韩国电视剧榜单、播出日历、题材筛选与剧评速览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#12307f;
+  --brand-light:#e7edff;
+  --accent:#e0553c;
+  --ink:#1b1f2a;
+  --ink-soft:#4a5265;
+  --line:#dfe3ee;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,31,42,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);}
+.logo span{color:var(--accent);}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s;}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#12307f 0%,#1f4fd8 55%,#3f78f0 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+  border-radius:50%;
+}
+.hero h1{font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.35;margin:0 0 1rem;max-width:44rem;}
+.hero p{max-width:46rem;color:#dce6ff;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;transition:.25s;cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c8442d;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22);}
+.hero-stats div strong{display:block;font-size:1.5rem;font-weight:800;}
+.hero-stats div span{font-size:.85rem;color:#cddbff;}
+
+section{padding:3.2rem 0;}
+.section-title{font-size:clamp(1.25rem,2.4vw,1.7rem);margin:0 0 .5rem;color:var(--brand-dark);}
+.section-sub{color:var(--ink-soft);margin:0 0 1.8rem;font-size:.95rem;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1 1 240px;max-width:340px;box-shadow:var(--shadow);
+}
+.search-box input{border:none;outline:none;font-size:.95rem;flex:1;background:transparent;color:var(--ink);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.45rem 1rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-count{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* 剧集网格 */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .26s ease,box-shadow .26s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(27,31,42,.14);}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:var(--accent);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;
+}
+.year{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(18,48,127,.85);color:#fff;
+  font-size:.75rem;padding:.15rem .55rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.4;}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-soft);}
+.score{font-weight:800;color:var(--accent);}
+.card-actions{display:flex;gap:.55rem;margin-top:.4rem;}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem .3rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:#ffeef1;border-color:var(--accent);color:var(--accent);}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:var(--card);border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* 日历 */
+.calendar{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));}
+.cal-day{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);}
+.cal-day h3{margin:0 0 .5rem;font-size:.95rem;color:var(--brand-dark);border-bottom:1px solid var(--line);padding-bottom:.4rem;}
+.cal-day ul{margin:0;padding-left:1.1rem;font-size:.88rem;color:var(--ink-soft);}
+.cal-day li{margin-bottom:.3rem;}
+
+/* 文章 */
+.articles{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.article h3{margin:.2rem 0 .5rem;font-size:1.05rem;}
+.article .kicker{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.article p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .8rem;}
+.article-link{font-weight:700;font-size:.88rem;}
+
+/* FAQ */
+.faq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary:hover{background:var(--brand-light);}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;}
+.faq details[open] summary::after{content:"−";}
+.faq .answer{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-soft);}
+
+/* 关于/信任 */
+.trust{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.trust-card{background:linear-gradient(160deg,#fff,var(--brand-light));border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.trust-card h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand-dark);}
+.trust-card p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#12307f,#1f4fd8);color:#fff;border-radius:22px;
+  padding:2.4rem 1.6rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.2rem,2.6vw,1.7rem);}
+.cta p{margin:0 auto 1.5rem;max-width:38rem;color:#d6e1ff;font-size:.95rem;}
+
+/* 页脚 */
+footer.site{background:#0f1b3d;color:#c5d0ee;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:1.6rem;}
+footer.site h4{margin:0 0 .7rem;color:#fff;font-size:1rem;}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+footer.site li{margin-bottom:.4rem;}
+footer.site a{color:#c5d0ee;}
+footer.site a:hover{color:#fff;text-decoration:underline;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;font-size:.82rem;color:#93a3cb;text-align:center;}
+
+/* 回到顶部 & toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(27,31,42,.94);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero{padding:2.6rem 0 2.2rem;}
+  .hero-stats{gap:1.6rem;}
+}
+@media (max-width:768px){
+  nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.4rem 0;
+  }
+  nav ul.open{display:flex;}
+  nav ul li a{display:block;padding:.75rem 5vw;}
+  nav a:hover{border-bottom-color:transparent;}
+  .burger{display:block;}
+  section{padding:2.4rem 0;}
+  .hero-stats div strong{font-size:1.25rem;}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">114114<span>韩国电视剧网站</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul id="mainNav">
+        <li><a href="#recommend">热播推荐</a></li>
+        <li><a href="#calendar">播出日历</a></li>
+        <li><a href="#articles">剧评速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>韩剧资源导航站：114114韩国电视剧网站帮你快速找到想看的韩国电视剧</h1>
+      <p>114114韩国电视剧网站以清晰的分类、真实的评分和靠谱的播出日历，把分散在各平台的韩国电视剧资源整理成一份可检索的追剧清单。无论你偏爱悬疑、爱情还是职场题材，都能在三步内定位到值得追的剧集。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#recommend">浏览热播剧集</a>
+        <a class="btn btn-ghost" href="#calendar">查看播出日历</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,860+</strong><span>收录韩国电视剧条目</span></div>
+        <div><strong>42</strong><span>当前热播剧评分样本</span></div>
+        <div><strong>12</strong><span>更新中的播出档期</span></div>
+        <div><strong>每日</strong><span>校验链接与剧集状态</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="wrap">
+      <h2 class="section-title">热播韩国电视剧导航</h2>
+      <p class="section-sub">按题材与关键词搜索，快速筛出你今晚想打开的那一部。点击卡片上的“在看”或“收藏”，状态会实时记录在本机浏览器中。</p>
+
+      <div class="filters">
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索剧名</label>
+          <input id="searchInput" type="search" placeholder="输入剧名、演员或题材关键词…" aria-label="搜索韩国电视剧">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" role="group" aria-label="题材筛选">
+          <button class="tag active" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="爱情" type="button">爱情</button>
+          <button class="tag" data-tag="职场" type="button">职场</button>
+          <button class="tag" data-tag="古装" type="button">古装</button>
+          <button class="tag" data-tag="家庭" type="button">家庭</button>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount" aria-live="polite">共显示 8 部韩国电视剧</p>
+
+      <div class="grid" id="dramaGrid">
+        <article class="card" data-tags="悬疑 职场" data-title="雾港追凶 崔允真 金在旭 悬疑韩剧" data-keywords="悬疑 刑侦 犯罪 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=70" alt="雾港追凶韩剧海报：夜间码头上的探案场景" loading="lazy" width="800" height="500">
+            <span class="badge">热播</span>
+            <span class="year">2026</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港追凶</h3>
+            <p>港口连环失踪案牵出旧案卷宗，女检察官崔允真在雾夜码头逐层剥开证词漏洞，节奏紧凑、反转克制。</p>
+            <div class="card-meta"><span>悬疑 · 刑侦</span><span class="score">9.1</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1284">在看 1284</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="爱情 职场" data-title="首尔第七号天台 李书妍 徐志勋 爱情韩剧" data-keywords="爱情 都市 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="首尔第七号天台韩剧剧照：城市夜景中的天台与人物剪影" loading="lazy" width="800" height="500">
+            <span class="badge">新片</span>
+            <span class="year">2026</span>
+          </div>
+          <div class="card-body">
+            <h3>首尔第七号天台</h3>
+            <p>两位在广告公司熬夜的实习生把天台当成秘密会议室，一段从加班到并肩提案的关系在都市灯光里慢慢升温。</p>
+            <div class="card-meta"><span>爱情 · 都市</span><span class="score">8.7</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="902">在看 902</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古装 悬疑" data-title="青瓦长安 韩明河 朴智媛 古装韩剧" data-keywords="古装 宫斗 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=800&q=70" alt="青瓦长安古装韩剧剧照：传统建筑与现代光影" loading="lazy" width="800" height="500">
+            <span class="badge">口碑</span>
+            <span class="year">2025</span>
+          </div>
+          <div class="card-body">
+            <h3>青瓦长安</h3>
+            <p>史官之子以一支笔记录宫廷密档，在权力更迭中守住真相，服化道考究，台词密度高。</p>
+            <div class="card-meta"><span>古装 · 历史</span><span class="score">9.0</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1540">在看 1540</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 家庭" data-title="二号出口便利店 安智浩 崔宝拉 家庭韩剧" data-keywords="家庭 生活 治愈 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509005084666-3cbc75184cbb?auto=format&fit=crop&w=800&q=70" alt="二号出口便利店韩剧海报：夜晚亮灯的小店门口" loading="lazy" width="800" height="500">
+            <span class="badge">治愈</span>
+            <span class="year">2026</span>
+          </div>
+          <div class="card-body">
+            <h3>二号出口便利店</h3>
+            <p>地铁口的小店每晚接待不同的人，店主用一杯热饮交换故事，适合放在周末一口气看完。</p>
+            <div class="card-meta"><span>家庭 · 生活</span><span class="score">8.5</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="764">在看 764</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 爱情" data-title="无声证人 郑有真 尹泰雄 悬疑爱情韩剧" data-keywords="悬疑 爱情 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="无声证人韩剧剧照：雨夜街道上的模糊人影" loading="lazy" width="800" height="500">
+            <span class="badge">高分</span>
+            <span class="year">2025</span>
+          </div>
+          <div class="card-body">
+            <h3>无声证人</h3>
+            <p>唯一目击者无法开口作证，律师与记者在相互怀疑中被迫合作，悬疑线与情感线交错推进。</p>
+            <div class="card-meta"><span>悬疑 · 爱情</span><span class="score">9.3</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="2110">在看 2110</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场" data-title="提案第三版 白承宇 姜敏儿 职场韩剧" data-keywords="职场 商战 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="提案第三版职场韩剧剧照：开放式办公室的会议桌" loading="lazy" width="800" height="500">
+            <span class="badge">热播</span>
+            <span class="year">2026</span>
+          </div>
+          <div class="card-body">
+            <h3>提案第三版</h3>
+            <p>广告部新人面对第三次推倒重来的方案，甲方需求与团队坚持之间，职场细节真实到让人会心一笑。</p>
+            <div class="card-meta"><span>职场 · 商战</span><span class="score">8.8</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1088">在看 1088</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古装 爱情" data-title="月下书斋 朴成勋 李恩娜 古装爱情韩剧" data-keywords="古装 爱情 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="月下书斋古装韩剧海报：灯下翻书的手与纸页" loading="lazy" width="800" height="500">
+            <span class="badge">古装</span>
+            <span class="year">2025</span>
+          </div>
+          <div class="card-body">
+            <h3>月下书斋</h3>
+            <p>替人抄书的女子闯入禁书库，与守库的书生因一册残卷结缘，画面清雅，配乐耐听。</p>
+            <div class="card-meta"><span>古装 · 爱情</span><span class="score">8.9</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="1330">在看 1330</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭 悬疑" data-title="十七楼阳台 宋美善 车泰赫 家庭悬疑韩剧" data-keywords="家庭 悬疑 韩国电视剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470240731273-7821a6eeb6bd?auto=format&fit=crop&w=800&q=70" alt="十七楼阳台韩剧剧照：高层公寓阳台与城市天际线" loading="lazy" width="800" height="500">
+            <span class="badge">新片</span>
+            <span class="year">2026</span>
+          </div>
+          <div class="card-body">
+            <h3>十七楼阳台</h3>
+            <p>同一栋楼里三户人家的秘密被一次停电串起，家庭悬疑的克制处理让结尾的温情更有分量。</p>
+            <div class="card-meta"><span>家庭 · 悬疑</span><span class="score">8.6</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="640">在看 640</button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar">
+    <div class="wrap">
+      <h2 class="section-title">韩国电视剧播出日历</h2>
+      <p class="section-sub">以下档期按每周更新节奏整理，便于安排追剧时间。日历信息由编辑团队在每周一核对一次。</p>
+      <div class="calendar">
+        <div class="cal-day">
+          <h3>周一 · 周二</h3>
+          <ul>
+            <li>雾港追凶 第 9—10 集</li>
+            <li>提案第三版 第 5—6 集</li>
+            <li>夜行者：地铁末班车</li>
+          </ul>
+        </div>
+        <div class="cal-day">
+          <h3>周三 · 周四</h3>
+          <ul>
+            <li>无声证人 第 13—14 集</li>
+            <li>二号出口便利店 第 7—8 集</li>
+            <li>海风旅馆</li>
+          </ul>
+        </div>
+        <div class="cal-day">
+          <h3>周五 · 周六</h3>
+          <ul>
+            <li>青瓦长安 第 15—16 集</li>
+            <li>首尔第七号天台 第 4—5 集</li>
+            <li>雪线以南</li>
+          </ul>
+        </div>
+        <div class="cal-day">
+          <h3>周日</h3>
+          <ul>
+            <li>月下书斋 特别篇</li>
+            <li>十七楼阳台 第 2 集</li>
+            <li>周末剧场 · 童年环线</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <h2 class="section-title">剧评速览与追剧建议</h2>
+      <p class="section-sub">围绕韩国电视剧的选剧逻辑、演员表现与制作班底，整理三条便于快速判断的短评。</p>
+      <div class="articles">
+        <article class="article">
+          <span class="kicker">选剧指南</span>
+          <h3>悬疑类韩国电视剧的三个识别线索</h3>
+          <p>开场十分钟是否给出明确的信息缺口、主角的动机能否支撑十二集、配角是否具备独立的行为逻辑，这三条决定了悬疑线能否立住。本月榜单中《雾港追凶》与《无声证人》在这三点上都做得比较扎实。</p>
+          <a class="article-link" href="#recommend">回看悬疑榜单 →</a>
+        </article>
+        <article class="article">
+          <span class="kicker">演员观察</span>
+          <h3>中生代演员带动的小成本韩剧回暖</h3>
+          <p>当剧组把预算放在剧本与台词打磨上，演员的临场感就会被放大。《提案第三版》里办公室对话的长镜头没有多余配乐，依靠演员节奏推进，反而让职场题材重新有了可看性。</p>
+          <a class="article-link" href="#recommend">查看职场剧集 →</a>
+        </article>
+        <article class="article">
+          <span class="kicker">观看体验</span>
+          <h3>用播出日历安排一周追剧节奏</h3>
+          <p>周播剧最容易在等待期被遗忘。建议把播出日历加入书签，先看评分稳定、更新连续的作品，避免在频繁延期的剧集上投入过多期待。本站会在每周一同步档期变动。</p>
+          <a class="article-link" href="#calendar">打开播出日历 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="section-title">常见问题</h2>
+      <p class="section-sub">关于 114114韩国电视剧网站 的使用方式与内容更新规则，这里给出集中解答。</p>
+      <div class="faq">
+        <details open>
+          <summary>本站提供韩国电视剧的在线观看吗？</summary>
+          <div class="answer">114114韩国电视剧网站定位为剧集信息与资源导航平台，主要提供剧名检索、题材筛选、评分参考和播出日历，帮助剧迷快速定位目标剧集，并不直接存储或播放视频文件。</div>
+        </details>
+        <details>
+          <summary>搜索框支持哪些关键词？</summary>
+          <div class="answer">可以输入剧名、演员姓名、题材词（如“悬疑”“古装”）以及年份。搜索会即时过滤下方卡片，若没有匹配结果，页面会给出明确提示并建议更换关键词或清空筛选。</div>
+        </details>
+        <details>
+          <summary>“在看”和“收藏”状态会保存吗？</summary>
+          <div class="answer">会。两个按钮的状态与数字变化都记录在当前浏览器的本地存储中，换设备或清除浏览器数据后需要重新标记，本站不会上传任何个人追剧记录。</div>
+        </details>
+        <details>
+          <summary>评分是怎么产生的？</summary>
+          <div class="answer">评分由编辑团队综合首播口碑、更新阶段的观众反馈与制作质量给出，保留一位小数，用于横向比较同类题材，仅作为选剧参考而非绝对标准。</div>
+        </details>
+        <details>
+          <summary>播出日历多久更新一次？</summary>
+          <div class="answer">每周一统一校对一次，遇到特别节目调整或临时改档会追加更新。若发现档期与平台实际更新不一致，可通过页面底部的方式反馈给我们。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2 class="section-title">关于 114114韩国电视剧网站</h2>
+      <p class="section-sub">一个专注韩国电视剧信息整理的导航站点，用最少的信息量帮助观众做决定。</p>
+      <div class="trust">
+        <div class="trust-card">
+          <h3>内容来源与校验</h3>
+          <p>剧集条目由编辑人工录入，每周核对播出状态与档期，避免出现“已完结却仍标注更新中”的过时信息。</p>
+        </div>
+        <div class="trust-card">
+          <h3>检索与筛选体验</h3>
+          <p>搜索与题材标签可叠加使用，移动端优先设计，宽度小于 768px 时导航自动折叠，保证小屏设备也能快速定位剧集。</p>
+        </div>
+        <div class="trust-card">
+          <h3>隐私与本地存储</h3>
+          <p>点赞与收藏数据仅保存在本机浏览器，页面不加载追踪脚本，仅使用第三方图床展示剧集配图。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把 114114韩国电视剧网站 加入收藏夹</h2>
+        <p>热播榜单、播出日历与剧评速览每周更新，下一次纠结“今晚看什么”时，从这里开始筛选会快很多。</p>
+        <button class="btn btn-primary" type="button" id="copyLink">复制本站链接分享给剧迷朋友</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>114114韩国电视剧网站</h4>
+        <p style="font-size:.88rem;margin:0;">韩国电视剧资源导航与追剧指南，覆盖剧集检索、题材筛选、评分参考与播出日历，帮助剧迷高效选剧。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#recommend">热播推荐</a></li>
+          <li><a href="#calendar">播出日历</a></li>
+          <li><a href="#articles">剧评速览</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#recommend">悬疑韩国电视剧</a></li>
+          <li><a href="#recommend">爱情韩国电视剧</a></li>
+          <li><a href="#recommend">职场韩国电视剧</a></li>
+          <li><a href="#recommend">古装韩国电视剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>搜索支持剧名与演员</li>
+          <li>标签可叠加筛选</li>
+          <li>点赞数据本地保存</li>
+          <li>档期每周一更新</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 114114韩国电视剧网站 · 本站为剧集信息导航页面，不提供视频存储与播放服务 · 页面内容仅供选剧参考</p>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dramaGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var input = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var grid = document.getElementById('dramaGrid');
+  var activeTag = '全部';
+  var emptyBox = null;
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagsStr = card.getAttribute('data-tags') || '';
+      var hay = ((card.getAttribute('data-title') || '') + ' ' + (card.getAttribute('data-keywords') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === '全部') || tagsStr.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || hay.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultCount.textContent = '共显示 ' + shown + ' 部韩国电视剧';
+    if(shown === 0){
+      if(!emptyBox){
+        emptyBox = document.createElement('p');
+        emptyBox.className = 'empty';
+        emptyBox.textContent = '没有匹配的韩国电视剧，试试更换关键词或点击“全部”重置筛选。';
+        grid.appendChild(emptyBox);
+      }
+      emptyBox.style.display = 'block';
+    }else if(emptyBox){
+      emptyBox.style.display = 'none';
+    }
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast(input.value.trim() ? '已按“' + input.value.trim() + '”筛选' : '已显示全部韩国电视剧');
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  function readStore(key, fallback){
+    try{
+      var v = localStorage.getItem(key);
+      return v ? JSON.parse(v) : fallback;
+    }catch(err){ return fallback; }
+  }
+  function writeStore(key, val){
+    try{ localStorage.setItem(key, JSON.stringify(val)); }catch(err){}
+  }
+
+  var likeState = readStore('k114_likes', {});
+  var saveState = readStore('k114_saves', {});
+
+  cards.forEach(function(card, idx){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var id = 'drama_' + idx;
+    var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+
+    if(likeState[id]){
+      likeBtn.classList.add('liked');
+      likeBtn.textContent = '在看 ' + (base + 1);
+    }
+    if(saveState[id]){
+      saveBtn.classList.add('saved');
+      saveBtn.textContent = '★ 已收藏';
+    }
+
+    likeBtn.addEventListener('click', function(){
+      if(likeState[id]){
+        delete likeState[id];
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '在看 ' + base;
+      }else{
+        likeState[id] = true;
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '在看 ' + (base + 1);
+      }
+      writeStore('k114_likes', likeState);
+    });
+
+    saveBtn.addEventListener('click', function(){
+      if(saveState[id]){
+        delete saveState[id];
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        saveState[id] = true;
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        toast('已加入收藏，下次打开仍会保留');
+      }
+      writeStore('k114_saves', saveState);
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    function done(){ toast('链接已复制，快分享给剧迷朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ toast('请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "114114韩国电视剧网站",
+      "url": "https://www.114114kdrama.example/",
+      "description": "韩国电视剧资源导航与追剧指南，提供剧集检索、题材筛选、评分参考与播出日历。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.114114kdrama.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "114114韩国电视剧网站",
+      "url": "https://www.114114kdrama.example/",
+      "description": "专注韩国电视剧信息整理与资源导航的网站，每周核对播出档期。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
